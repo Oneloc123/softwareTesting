@@ -1,0 +1,23 @@
+GROUP 12 – SOFTWARE TESTING PROJECT
+
+1. GitHub Repository URL:
+https://github.com/Oneloc123/Software-Testing-Group12.git
+2. Google Sheets – Test Cases URL:
+https://docs.google.com/spreadsheets/d/1wrkdcNGu5r3Na2aPEN8ZU6CQ93wlo7zulGoj2DNdjzI/edit?usp=sharing
+3. Google Sheets – Task Assignment & Progress URL:
+https://docs.google.com/spreadsheets/d/1n4Jcsyh-vxERjSx_KGfO5XCVH_Ihrq8x0nRvg4ppaOw/edit?usp=sharing
+4. Google Sheets – Defect List URL:
+https://docs.google.com/spreadsheets/d/1LEBGlcBryalgWaWaH9Bt6E18jNVLXyKYQsfebIS0IvU/edit?usp=sharing
+5. Google Slides – Final Presentation URL:
+https://docs.google.com/presentation/d/19SPFgLznO44bAOZ-iQJLkUYpql2HK2ySrZDe3754cxg/edit
+6. Google Drive – Test Report & Evidence URL:
+https://drive.google.com/drive/folders/1MvSpcXnamGw4wk8RoEGZ9umwyX2-Rk3t?usp=sharing
+7. Website URL:
+https://hr.demo.horilla.com/
+
+8. Team Members:
+- 23130175 – TranBuuLoc – Oneloc123
+- 23130017 - DoanNgocAnh - NgocAnh998
+- 23130111 - LaiThiHoa - LaiThiHoa01
+- 23130197 - DangHoaiNam - 23130197-Nam
+- 23130107 - NguyenDinhHieu - hieuquenbt
